@@ -30,6 +30,45 @@ MLOps を主テーマとする **arXiv 論文のみ**（オープンアクセス
 OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`/mlops-investigate 5`）で、Subagent を最大限並列化した調査を実行する。
 役割分担・Wave 構成・書き込み権限は `docs/execution.md`、検証と一覧更新は `/mlops-aggregate` コマンドを参照。
 
+## Best Paper 30（まず読む30編）
+
+登録済み272件から、**領域バランス**と**実務有用性**を基準に選んだ、最初に読むべき30編。
+配分は 01:4件 / 02:3件 / 03:3件 / 04:3件 / 05:4件 / 06:3件 / 07:3件 / 08:3件 / 09:4件。
+番号はライフサイクル順（01→09）の読む順であり、優劣順ではない。各選定理由は本リポジトリの要約ファイル（概要・実務への含意）で確認できた範囲のみに基づく（引用数等の外部指標は使わない）。数値は著者ら報告の範囲であり、自組織への適用可否は個別検証が前提。arXiv 論文は査読前であり得る点に留意。
+
+| # | 論文 | 年 | 領域 | 選定理由（実務有用性） | 詳細 |
+|---|---|---|---|---|---|
+| 1 | [Machine Learning Operations (MLOps): Overview, Definition, and Architecture](https://arxiv.org/abs/2205.02302) | 2022 | 01 総論 | MLOps の定義・原則・コンポーネント・役割・アーキテクチャを一度に俯瞰する出発点（文献レビュー＋ツールレビュー＋専門家インタビュー） | [詳細](papers/01-foundations/2205.02302-mlops-overview-definition-architecture.md) |
+| 2 | [Operationalizing Machine Learning: An Interview Study](https://arxiv.org/abs/2209.09125) | 2022 | 01 総論 | 本番 ML エンジニア18名のインタビューから抽出された Velocity／Validation／Versioning の3変数で、自組織の弱点を診断する軸になる | [詳細](papers/01-foundations/2209.09125-operationalizing-ml-interview-study.md) |
+| 3 | [Characterizing machine learning process: A maturity framework](https://arxiv.org/abs/1811.04871) | 2018 | 01 総論 | CMM を再解釈した成熟度フレームワーク。組織の現在地と次の一手を確認する枠組みの起点 | [詳細](papers/01-foundations/1811.04871-ml-process-maturity-framework.md) |
+| 4 | [A Multivocal Review of MLOps Practices, Challenges and Open Issues](https://arxiv.org/abs/2406.09737) | 2024 | 01 総論 | 査読150件＋グレイ48件の体系的レビュー。自組織の実践・課題を概念枠組みにマッピングして不足領域を特定する最新スナップショット | [詳細](papers/01-foundations/2406.09737-mlops-practices-multivocal-review.md) |
+| 5 | [Production Machine Learning Pipelines: Empirical Analysis and Optimization Opportunities](https://arxiv.org/abs/2103.16007) | 2021 | 02 データ | Google 本番パイプライン3000本の provenance 分析。無駄な計算コストを50%削減できる可能性を示し、パイプライン可視化の実証的根拠になる | [詳細](papers/02-data-and-features/2103.16007-production-ml-pipelines-analysis.md) |
+| 6 | [Moving Fast With Broken Data](https://arxiv.org/abs/2303.06094) | 2023 | 02 データ | Meta の自動データ検証 GATE。partition 要約比較で破損検知し、Instagram で precision を平均2.1倍改善（著者報告）。再学習前ゲート設計の参照点 | [詳細](papers/02-data-and-features/2303.06094-moving-fast-broken-data.md) |
+| 7 | [Managing ML Pipelines: Feature Stores and the Coming Wave of Embedding Ecosystems](https://arxiv.org/abs/2108.05053) | 2021 | 02 データ | Feature Store（point-in-time join、online/offline dual store）の役割と、embedding 中心パイプラインでは版管理・品質測定が不足するという注意喚起 | [詳細](papers/02-data-and-features/2108.05053-feature-stores-ml-pipelines.md) |
+| 8 | [Asset Management in Machine Learning: A Survey](https://arxiv.org/abs/2102.06919) | 2021 | 03 学習・実験 | MLアセット管理支援17ツールの feature-based survey。アセット種別・粒度・収集の侵入性で実験管理ツールを比較・選定する材料 | [詳細](papers/03-training-and-experiments/2102.06919-asset-management-ml-survey.md) |
+| 9 | [A System for Massively Parallel Hyperparameter Tuning](https://arxiv.org/abs/1810.05934) | 2018 | 03 学習・実験 | 非同期化した ASHA で大規模分散ハイパーパラメータ探索を実証（500ワーカー）。Determined AI で本番品質システムに組み込む際の設計判断が実務に効く | [詳細](papers/03-training-and-experiments/1810.05934-massively-parallel-hyperparameter-tuning.md) |
+| 10 | [Reproducibility in Machine Learning-based Research: Overview, Barriers and Drivers](https://arxiv.org/abs/2406.14325) | 2024 | 03 学習・実験 | 再現性の障壁と推進要因を対応づけたマッピング。実験基盤整備のチェックリストとして社内 ML 開発に転用できる | [詳細](papers/03-training-and-experiments/2406.14325-reproducibility-ml-research-overview.md) |
+| 11 | [Continuous Integration of Machine Learning Models with ease.ml/ci: Towards a Rigorous Yet Practical Treatment](https://arxiv.org/abs/1903.00278) | 2019 | 04 自動化 | モデルを第一級市民として扱う CI の先駆け。信頼性制約付きゲートを DSL で記述し、必要ラベル数を最大2桁削減する手法を提案 | [詳細](papers/04-pipeline-automation/1903.00278-ease-ml-ci-continuous-integration.md) |
+| 12 | [The Pipeline for the Continuous Development of Artificial Intelligence Models -- Current State of Research and Practice](https://arxiv.org/abs/2301.09001) | 2023 | 04 自動化 | 情報源151件のレビュー＋実務者9件のインタビューで、再学習トリガ一覧と4ステージ taxonomy を提示。継続的開発パイプライン設計の地図 | [詳細](papers/04-pipeline-automation/2301.09001-continuous-development-ai-pipeline.md) |
+| 13 | [Reasonable Scale Machine Learning with Open-Source Metaflow](https://arxiv.org/abs/2303.11761) | 2023 | 04 自動化 | 中規模現場向けに、同一コードでローカル実験からクラウド実行まで扱う Metaflow。everything-as-code と自動版管理で小規模チームの所有を可能にする | [詳細](papers/04-pipeline-automation/2303.11761-metaflow-open-source-ml.md) |
+| 14 | [Clipper: A Low-Latency Online Prediction Serving System](https://arxiv.org/abs/1612.03079) | 2016 | 05 デプロイ | フレームワーク非依存の提供層（キャッシング／バッチ処理／適応的モデル選択）の原型。複数フレームワークのモデルをオンラインサービスへ出す設計の起点 | [詳細](papers/05-deployment-and-serving/1612.03079-clipper-prediction-serving.md) |
+| 15 | [TensorFlow-Serving: Flexible, High-Performance ML Serving](https://arxiv.org/abs/1712.06139) | 2017 | 05 デプロイ | Google 本番提供システム。学習→提供の統合の柔軟性と推論コアパスの最適化を分ける設計は、モデル更新頻度が高い運用の参照点 | [詳細](papers/05-deployment-and-serving/1712.06139-tensorflow-serving.md) |
+| 16 | [INFaaS: A Model-less and Managed Inference Serving System](https://arxiv.org/abs/1905.13348) | 2019 | 05 デプロイ | 開発者は精度・性能要件だけを指定し、システムがクエリ単位でモデルバリアントとハードウェアを選択する model-less serving の概念 | [詳細](papers/05-deployment-and-serving/1905.13348-infaas-model-less-inference-serving.md) |
+| 17 | [On the Cost of Model-Serving Frameworks: An Experimental Evaluation](https://arxiv.org/abs/2411.10337) | 2024 | 05 デプロイ | 提供フレームワーク5種×4シナリオの実験評価。DL専用フレームワークが低レイテンシを示すなど、選定時の比較材料（具体的な差分は本文確認が前提） | [詳細](papers/05-deployment-and-serving/2411.10337-cost-model-serving-frameworks.md) |
+| 18 | [Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372) | 2019 | 06 監視 | タグ／スライス単位の細粒度監視と教師データ改善を直結。1年以上の本番利用と数十億クエリ処理の報告があり、全体指標だけでは見逃す品質問題への対策になる | [詳細](papers/06-monitoring-and-observability/1909.05372-overton-ml-monitoring-system.md) |
+| 19 | [Towards Observability for Production Machine Learning Pipelines](https://arxiv.org/abs/2108.13557) | 2021 | 06 監視 | 検知・診断・反応の3課題に分解し、既存ツールをラップする bolt-on 型可観測性アーキテクチャを提示。監視基盤設計の参照点 | [詳細](papers/06-monitoring-and-observability/2108.13557-observability-production-ml-pipelines.md) |
+| 20 | [AlerTiger: Deep Learning for AI Model Health Monitoring at LinkedIn](https://arxiv.org/abs/2306.01977) | 2023 | 06 監視 | LinkedIn 本番モデルの大半に1年以上デプロイされ、入力特徴量・出力スコアの統計量異常をアラート可能な形に変換する大規模監視の実例 | [詳細](papers/06-monitoring-and-observability/2306.01977-alertiger-model-health-monitoring.md) |
+| 21 | [SoK: Machine Learning Governance](https://arxiv.org/abs/2109.10870) | 2021 | 07 ガバナンス | 識別・説明責任・保証・ライフサイクル管理の4要素で ML ガバナンスを体系化。監査証拠とパッチ／引退手続きを最初から設計する根拠 | [詳細](papers/07-governance-security-compliance/2109.10870-ml-governance-sok.md) |
+| 22 | [Responsible AI Pattern Catalogue: A Collection of Best Practices for AI Governance and Engineering](https://arxiv.org/abs/2209.04963) | 2022 | 07 ガバナンス | 文脈・課題・解決策・利点・欠点・用途で記述された再利用可能パターン集。準拠ゲートや監査証跡を既存パイプラインに追加する具体形のカタログ | [詳細](papers/07-governance-security-compliance/2209.04963-responsible-ai-pattern-catalogue.md) |
+| 23 | [AuditMAI: Towards An Infrastructure for Continuous AI Auditing](https://arxiv.org/abs/2406.14243) | 2024 | 07 ガバナンス | 一回限りの手作業監査から継続監査へ移すブループリント。監査質問に基づくスコーピングと成果物統合の考え方が実務に効く | [詳細](papers/07-governance-security-compliance/2406.14243-auditmai-continuous-ai-auditing.md) |
+| 24 | [Scalable End-to-End ML Platforms: from AutoML to Self-serve](https://arxiv.org/abs/2302.14139) | 2023 | 08 基盤 | self-serve を必須10件＋任意6件で定義し、商用デプロイ済みプラットフォーム2件で例示。社内MLプラットフォームの採用条件と保守負荷の両面を扱う | [詳細](papers/08-platform-infrastructure/2302.14139-scalable-end-to-end-ml-platforms.md) |
+| 25 | [Singularity: Planet-Scale, Preemptive and Elastic Scheduling of AI Workloads](https://arxiv.org/abs/2202.07848) | 2022 | 08 基盤 | Microsoft のスケジューリングサービス。全ジョブをデフォルトでプリエンプタブル／移行可能／弾性リサイズ可能にする設計とスループットSLAの考え方 | [詳細](papers/08-platform-infrastructure/2202.07848-singularity-ai-workload-scheduling.md) |
+| 26 | [CodeReef: an open platform for portable MLOps, reusable automation actions and reproducible benchmarking](https://arxiv.org/abs/2001.07935) | 2020 | 08 基盤 | モデルと全依存関係を portable な archive として共有し、build／benchmark／test を自動化するオープン基盤。再現可能なベンチマークをプラットフォーム機能にする設計 | [詳細](papers/08-platform-infrastructure/2001.07935-codereef-mlops-platform.md) |
+| 27 | [SPADE: Synthesizing Data Quality Assertions for Large Language Model Pipelines](https://arxiv.org/abs/2401.03038) | 2024 | 09 LLMOps | プロンプトへの指示追加履歴から出力検査アサーションを自動合成。実世界9パイプラインで評価され、LangSmith 上で2000超のパイプラインに使われたと報告 | [詳細](papers/09-llmops/2401.03038-spade-data-quality-assertions-llm.md) |
+| 28 | [Evaluation-Driven Development and Operations of LLM Agents: A Process Model and Reference Architecture](https://arxiv.org/abs/2411.13768) | 2024 | 09 LLMOps | オフライン評価とオンライン監視を閉ループで統一する EDDOps のプロセスモデルと参照アーキテクチャ。評価を継続的統治として組み込む指針 | [詳細](papers/09-llmops/2411.13768-evaluation-driven-llm-agent-operations.md) |
+| 29 | [RAGOps: Operating and Managing Retrieval-Augmented Generation Pipelines](https://arxiv.org/abs/2506.03401) | 2025 | 09 LLMOps | 外部データの変化への対応を組み込んだ RAG 運用枠組み（4+1ビューとライフサイクル）。データ取り込み・検証・再評価を運用サイクルに入れる設計材料 | [詳細](papers/09-llmops/2506.03401-ragops-pipeline-management.md) |
+| 30 | [(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs](https://arxiv.org/abs/2311.11123) | 2023 | 09 LLMOps | サイレントに更新される LLM API に対するプロンプト回帰テストの再検討。スライス単位の劣化とプロンプト陳腐化を捉える運用（モデル版とプロンプト版の組での記録）の根拠 | [詳細](papers/09-llmops/2311.11123-prompt-regression-testing-llm-apis.md) |
+
 ## 論文リスト
 
 <!-- PAPER-LIST:START -->
@@ -180,7 +219,7 @@ OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`
 | 2019 | Continuous Integration of Machine Learning Models with ease.ml/ci: Towards a Rigorous Yet Practical Treatment | Cedric Renggli 他 | [1903.00278](https://arxiv.org/abs/1903.00278) | [詳細](papers/04-pipeline-automation/1903.00278-ease-ml-ci-continuous-integration.md) |
 | 2018 | Castor: Contextual IoT Time Series Data and Model Management at Scale | Bei Chen 他 | [1811.08566](https://arxiv.org/abs/1811.08566) | [詳細](papers/04-pipeline-automation/1811.08566-castor-iot-model-management.md) |
 
-### 05. デプロイ・推論提供 (`05-deployment-and-serving`、33件)
+### 05. デプロイ・推論提供 (`05-deployment-and-serving`、32件)
 
 | 年 | タイトル | 著者 | arXiv ID | 詳細 |
 |---|---|---|---|---|
@@ -201,7 +240,6 @@ OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`
 | 2023 | A Survey of Serverless Machine Learning Model Inference | Kamil Kojs | [2311.13587](https://arxiv.org/abs/2311.13587) | [詳細](papers/05-deployment-and-serving/2311.13587-serverless-ml-inference-survey.md) |
 | 2023 | AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving | Zhuohan Li 他 | [2302.11665](https://arxiv.org/abs/2302.11665) | [詳細](papers/05-deployment-and-serving/2302.11665-alpaserve-model-serving.md) |
 | 2023 | EdgeServe: A Streaming System for Decentralized Model Serving | Ted Shaowang 他 | [2303.08028](https://arxiv.org/abs/2303.08028) | [詳細](papers/05-deployment-and-serving/2303.08028-edgeserve-decentralized-serving.md) |
-| 2023 | Model Share AI: An Integrated Toolkit for Collaborative Machine Learning Model Development, Provenance Tracking, and Deployment in Python | Heinrich Peters 他 | [2309.15719](https://arxiv.org/abs/2309.15719) | [詳細](papers/05-deployment-and-serving/2309.15719-model-share-ai-toolkit.md) |
 | 2023 | Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference | Minchen Yu 他 | [2306.03622](https://arxiv.org/abs/2306.03622) | [詳細](papers/05-deployment-and-serving/2306.03622-torpor-serverless-gpu-inference.md) |
 | 2022 | A VM/Containerized Approach for Scaling TinyML Applications | Meelis Lootus 他 | [2202.05057](https://arxiv.org/abs/2202.05057) | [詳細](papers/05-deployment-and-serving/2202.05057-tinyml-vm-containerized-scaling.md) |
 | 2022 | TinyMLOps: Operational Challenges for Widespread Edge AI Adoption | Sam Leroux 他 | [2203.10923](https://arxiv.org/abs/2203.10923) | [詳細](papers/05-deployment-and-serving/2203.10923-tinymlops-edge-operations.md) |
@@ -287,7 +325,7 @@ OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`
 | 2021 | SoK: Machine Learning Governance | Varun Chandrasekaran 他 | [2109.10870](https://arxiv.org/abs/2109.10870) | [詳細](papers/07-governance-security-compliance/2109.10870-ml-governance-sok.md) |
 | 2020 | Risk Management Framework for Machine Learning Security | Jakub Breier 他 | [2012.04884](https://arxiv.org/abs/2012.04884) | [詳細](papers/07-governance-security-compliance/2012.04884-ml-security-risk-management-framework.md) |
 
-### 08. 基盤・プラットフォーム (`08-platform-infrastructure`、28件)
+### 08. 基盤・プラットフォーム (`08-platform-infrastructure`、29件)
 
 | 年 | タイトル | 著者 | arXiv ID | 詳細 |
 |---|---|---|---|---|
@@ -303,6 +341,7 @@ OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`
 | 2024 | MLOPS in a multicloud environment: Typical Network Topology | Boyang Yan | [2407.20494](https://arxiv.org/abs/2407.20494) | [詳細](papers/08-platform-infrastructure/2407.20494-mlops-multicloud-network-topology.md) |
 | 2023 | CarbonScaler: Leveraging Cloud Workload Elasticity for Optimizing Carbon-Efficiency | Walid A. Hanafy 他 | [2302.08681](https://arxiv.org/abs/2302.08681) | [詳細](papers/08-platform-infrastructure/2302.08681-carbonscaler-cloud-carbon-efficiency.md) |
 | 2023 | Comparison of Autoscaling Frameworks for Containerised Machine-Learning-Applications in a Local and Cloud Environment | Christian Schroeder 他 | [2311.18659](https://arxiv.org/abs/2311.18659) | [詳細](papers/08-platform-infrastructure/2311.18659-autoscaling-ml-applications-comparison.md) |
+| 2023 | Model Share AI: An Integrated Toolkit for Collaborative Machine Learning Model Development, Provenance Tracking, and Deployment in Python | Heinrich Peters 他 | [2309.15719](https://arxiv.org/abs/2309.15719) | [詳細](papers/08-platform-infrastructure/2309.15719-model-share-ai-toolkit.md) |
 | 2023 | Scalable End-to-End ML Platforms: from AutoML to Self-serve | Igor L. Markov 他 | [2302.14139](https://arxiv.org/abs/2302.14139) | [詳細](papers/08-platform-infrastructure/2302.14139-scalable-end-to-end-ml-platforms.md) |
 | 2023 | Towards Democratizing AI: A Comparative Analysis of AI as a Service Platforms and the Open Space for Machine Learning Approach | Dennis Rall 他 | [2311.04518](https://arxiv.org/abs/2311.04518) | [詳細](papers/08-platform-infrastructure/2311.04518-ai-as-a-service-platforms-comparison.md) |
 | 2022 | Aryl: An Elastic Cluster Scheduler for Deep Learning | Jiamin Li 他 | [2202.07896](https://arxiv.org/abs/2202.07896) | [詳細](papers/08-platform-infrastructure/2202.07896-aryl-elastic-cluster-scheduler.md) |
