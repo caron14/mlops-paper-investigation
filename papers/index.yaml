@@ -1420,16 +1420,6 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2303.08028
     file: papers/05-deployment-and-serving/2303.08028-edgeserve-decentralized-serving.md
-  - arxiv_id: 2309.15719
-    arxiv_version: v1
-    title: "Model Share AI: An Integrated Toolkit for Collaborative Machine Learning Model Development, Provenance Tracking, and Deployment in Python"
-    authors: ["Heinrich Peters", "Michael Parrott"]
-    year: 2023
-    domain: 05-deployment-and-serving
-    tags: ["model-registry", "model-serving", "reproducibility"]
-    status: reviewed
-    url: https://arxiv.org/abs/2309.15719
-    file: papers/05-deployment-and-serving/2309.15719-model-share-ai-toolkit.md
   - arxiv_id: 2306.03622
     arxiv_version: v3
     title: "Torpor: GPU-Enabled Serverless Computing for Low-Latency, Resource-Efficient Inference"
@@ -2290,6 +2280,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2311.18659
     file: papers/08-platform-infrastructure/2311.18659-autoscaling-ml-applications-comparison.md
+  - arxiv_id: 2309.15719
+    arxiv_version: v1
+    title: "Model Share AI: An Integrated Toolkit for Collaborative Machine Learning Model Development, Provenance Tracking, and Deployment in Python"
+    authors: ["Heinrich Peters", "Michael Parrott"]
+    year: 2023
+    domain: 08-platform-infrastructure
+    tags: ["model-registry", "model-serving", "reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2309.15719
+    file: papers/08-platform-infrastructure/2309.15719-model-share-ai-toolkit.md
   - arxiv_id: 2302.14139
     arxiv_version: v3
     title: "Scalable End-to-End ML Platforms: from AutoML to Self-serve"
