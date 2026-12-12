@@ -50,6 +50,11 @@ Wave 5  Aggregate  Orchestrator が build_index.py / validate.py で集約・検
 各 Scout は abs ページで検証済みの候補を「採用候補 = 目標件数、予備 = 目標件数の6割以上」を目安に返す。
 予備が多いほど、Researcher の却下時に Wave 1.5 を介さず補充できる。
 
+Wave 1.5 では Scout の結果に加えて、`scripts/arxiv_search.py`（arXiv API・標準ライブラリのみ）で候補を機械的に補完できる。
+例：`python3 scripts/arxiv_search.py --domain 05-deployment-and-serving --angle A --max-results 50`、全18クエリは `--all-presets`。
+出力は `working/arxiv-search/results.json`（gitignore対象）で、登録済みIDには `existing: true` が付く。
+リクエスト間隔は既定3秒（429/503時は指数バックオフで再試行）──取得は直列に行い、選別・執筆・検証を並列化する。
+
 ## 4. 書き込み権限マトリクス（競合防止の中核）
 
 | ファイル | Scout | Researcher | Verifier | Orchestrator |
