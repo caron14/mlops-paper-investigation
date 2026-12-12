@@ -23,6 +23,7 @@
 ## 検索式の例（Scout の起点）
 
 arXiv 上で次を組み合わせて検索し、abs ページで上記チェックを行う。
+機械的回収には `scripts/arxiv_search.py`（arXiv API）も使える（`docs/execution.md` 参照）。その結果は候補であり、abs ページでの検証と上記チェックリストの判定を経てから採用する。
 
 - 全体：`all:"MLOps"`, `all:"ModelOps"`, `all:"machine learning operations"`, `all:"ML pipeline" operations`
 - 領域別：`feature store`, `continuous training`, `model monitoring`, `model registry`, `experiment tracking`,
