@@ -1,5 +1,35 @@
 # 生成物: scripts/build_index.py により自動生成。手編集禁止。
 papers:
+  - arxiv_id: 2604.16371
+    arxiv_version: v1
+    title: "A Systematic Review of MLOps Tools: Tool Adoption, Lifecycle Coverage, and Critical Insights"
+    authors: ["Zakkarija Micallef", "Keerthiga Rajenthiram", "Ilias Gerostathopoulos"]
+    year: 2026
+    domain: 01-foundations
+    tags: ["survey"]
+    status: reviewed
+    url: https://arxiv.org/abs/2604.16371
+    file: papers/01-foundations/2604.16371-systematic-review-mlops-tools.md
+  - arxiv_id: 2601.18591
+    arxiv_version: v1
+    title: "How are MLOps Frameworks Used in Open Source Projects? An Empirical Characterization"
+    authors: ["Fiorella Zampetti", "Federico Stocchetti", "Federica Razzano", "Damian Andrew Tamburri", "Massimiliano Di Penta"]
+    year: 2026
+    domain: 01-foundations
+    tags: ["survey"]
+    status: reviewed
+    url: https://arxiv.org/abs/2601.18591
+    file: papers/01-foundations/2601.18591-mlops-frameworks-open-source.md
+  - arxiv_id: 2608.17824
+    arxiv_version: v1
+    title: "Reshaping the SDLC for Data- and AI-Centric Systems"
+    authors: ["Mamdouh Alenezi"]
+    year: 2026
+    domain: 01-foundations
+    tags: ["survey"]
+    status: reviewed
+    url: https://arxiv.org/abs/2608.17824
+    file: papers/01-foundations/2608.17824-reshaping-sdlc-data-ai-systems.md
   - arxiv_id: 2502.15758
     arxiv_version: v1
     title: "Maturity Framework for Enhancing Machine Learning Quality"
@@ -40,6 +70,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2406.19847
     file: papers/01-foundations/2406.19847-mlops-architectures-mapping-study.md
+  - arxiv_id: 2409.19416
+    arxiv_version: v1
+    title: "Machine Learning Operations: A Mapping Study"
+    authors: ["Abhijit Chakraborty", "Suddhasvatta Das", "Kevin Gary"]
+    year: 2024
+    domain: 01-foundations
+    tags: ["survey"]
+    status: reviewed
+    url: https://arxiv.org/abs/2409.19416
+    file: papers/01-foundations/2409.19416-mlops-mapping-study.md
   - arxiv_id: 2304.07296
     arxiv_version: v1
     title: "MLOps Spanning Whole Machine Learning Life Cycle: A Survey"
@@ -90,6 +130,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2210.11831
     file: papers/01-foundations/2210.11831-ml-lifecycle-artifacts-survey.md
+  - arxiv_id: 2209.09125
+    arxiv_version: v1
+    title: "Operationalizing Machine Learning: An Interview Study"
+    authors: ["Shreya Shankar", "Rolando Garcia", "Joseph M. Hellerstein", "Aditya G. Parameswaran"]
+    year: 2022
+    domain: 01-foundations
+    tags: ["industry"]
+    status: reviewed
+    url: https://arxiv.org/abs/2209.09125
+    file: papers/01-foundations/2209.09125-operationalizing-ml-interview-study.md
+  - arxiv_id: 2101.03989
+    arxiv_version: v2
+    title: "Technology Readiness Levels for Machine Learning Systems"
+    authors: ["Alexander Lavin", "Ciarán M. Gilligan-Lee", "Alessya Visnjic", "Siddha Ganju", "Dava Newman", "Atılım Güneş Baydin", "Sujoy Ganguly", "Danny Lange", "Amit Sharma", "Stephan Zheng", "Eric P. Xing", "Adam Gibson", "James Parr", "Chris Mattmann", "Yarin Gal"]
+    year: 2021
+    domain: 01-foundations
+    tags: ["maturity-model", "responsible-ai"]
+    status: reviewed
+    url: https://arxiv.org/abs/2101.03989
+    file: papers/01-foundations/2101.03989-technology-readiness-levels-ml.md
   - arxiv_id: 1811.04871
     arxiv_version: v1
     title: "Characterizing machine learning process: A maturity framework"
@@ -100,6 +160,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/1811.04871
     file: papers/01-foundations/1811.04871-ml-process-maturity-framework.md
+  - arxiv_id: 2610.13806
+    arxiv_version: v1
+    title: "FORTE: A Production Framework for Feature Evaluation and Deprecation in Industrial Recommender Systems"
+    authors: ["Vishnu Arun", "Adam Obeng", "Tianyou Wang", "Zilin Ren", "Mukuntha Narayanan Sundararaman", "Han Wang", "Shivin Thukral", "Zhixiang Wang", "Saurabh Vishwas Joshi", "Darren Reger"]
+    year: 2026
+    domain: 02-data-and-features
+    tags: ["industry", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2610.13806
+    file: papers/02-data-and-features/2610.13806-forte-feature-deprecation-framework.md
   - arxiv_id: 2508.15105
     arxiv_version: v4
     title: "Declarative Data Pipeline for Large Scale ML Services"
@@ -120,6 +190,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2504.00786
     file: papers/02-data-and-features/2504.00786-featinsight-feature-management.md
+  - arxiv_id: 2401.08895
+    arxiv_version: v4
+    title: "cedar: Optimized and Unified Machine Learning Input Data Pipelines"
+    authors: ["Mark Zhao", "Emanuel Adamiak", "Christos Kozyrakis"]
+    year: 2024
+    domain: 02-data-and-features
+    tags: ["cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2401.08895
+    file: papers/02-data-and-features/2401.08895-cedar-ml-input-data-pipelines.md
   - arxiv_id: 2306.02421
     arxiv_version: v1
     title: "Auto-Validate by-History: Auto-Program Data Quality Constraints to Validate Recurring Data Pipelines"
@@ -130,6 +210,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2306.02421
     file: papers/02-data-and-features/2306.02421-auto-validate-by-history.md
+  - arxiv_id: 2306.15538
+    arxiv_version: v2
+    title: "DataCI: A Platform for Data-Centric AI on Streaming Data"
+    authors: ["Huaizheng Zhang", "Yizheng Huang", "Yuanming Li"]
+    year: 2023
+    domain: 02-data-and-features
+    tags: ["reproducibility", "dataset-management"]
+    status: reviewed
+    url: https://arxiv.org/abs/2306.15538
+    file: papers/02-data-and-features/2306.15538-dataci-streaming-data-platform.md
   - arxiv_id: 2303.08301
     arxiv_version: v1
     title: "Dataset Management Platform for Machine Learning"
@@ -170,6 +260,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2310.18079
     file: papers/02-data-and-features/2310.18079-data-pipeline-provenance.md
+  - arxiv_id: 2102.07750
+    arxiv_version: v1
+    title: "A Data Quality-Driven View of MLOps"
+    authors: ["Cedric Renggli", "Luka Rimanic", "Nezihe Merve Gürel", "Bojan Karlaš", "Wentao Wu", "Ce Zhang"]
+    year: 2021
+    domain: 02-data-and-features
+    tags: ["survey"]
+    status: reviewed
+    url: https://arxiv.org/abs/2102.07750
+    file: papers/02-data-and-features/2102.07750-data-quality-view-mlops.md
+  - arxiv_id: 2108.05935
+    arxiv_version: v2
+    title: "Data Quality Toolkit: Automatic assessment of data quality and remediation for machine learning datasets"
+    authors: ["Nitin Gupta", "Hima Patel", "Shazia Afzal", "Naveen Panwar", "Ruhi Sharma Mittal", "Shanmukha Guttula", "Abhinav Jain", "Lokesh Nagalapatti", "Sameep Mehta", "Sandeep Hans", "Pranay Lohia", "Aniya Aggarwal", "Diptikalyan Saha"]
+    year: 2021
+    domain: 02-data-and-features
+    tags: ["industry"]
+    status: reviewed
+    url: https://arxiv.org/abs/2108.05935
+    file: papers/02-data-and-features/2108.05935-data-quality-toolkit.md
   - arxiv_id: 2108.05053
     arxiv_version: v1
     title: "Managing ML Pipelines: Feature Stores and the Coming Wave of Embedding Ecosystems"
@@ -250,6 +360,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2402.13831
     file: papers/03-training-and-experiments/2402.13831-mlxp-replicable-experiments.md
+  - arxiv_id: 2402.06268
+    arxiv_version: v1
+    title: "YAMLE: Yet Another Machine Learning Environment"
+    authors: ["Martin Ferianc", "Miguel Rodrigues"]
+    year: 2024
+    domain: 03-training-and-experiments
+    tags: ["reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2402.06268
+    file: papers/03-training-and-experiments/2402.06268-yamle-ml-environment.md
+  - arxiv_id: 2304.09175
+    arxiv_version: v1
+    title: "Memento: Facilitating Effortless, Efficient, and Reliable ML Experiments"
+    authors: ["Zac Pullar-Strecker", "Xinglong Chang", "Liam Brydon", "Ioannis Ziogas", "Katharina Dost", "Jörg Wicker"]
+    year: 2023
+    domain: 03-training-and-experiments
+    tags: ["reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2304.09175
+    file: papers/03-training-and-experiments/2304.09175-memento-ml-experiments.md
   - arxiv_id: 2211.06783
     arxiv_version: v1
     title: "EdnaML: A Declarative API and Framework for Reproducible Deep Learning"
@@ -270,6 +400,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2202.10979
     file: papers/03-training-and-experiments/2202.10979-lifelong-experiment-database-reproducibility.md
+  - arxiv_id: 2205.01853
+    arxiv_version: v1
+    title: "SMLT: A Serverless Framework for Scalable and Adaptive Machine Learning Design and Training"
+    authors: ["Ahsan Ali", "Syed Zawad", "Paarijaat Aditya", "Istemi Ekin Akkus", "Ruichuan Chen", "Feng Yan"]
+    year: 2022
+    domain: 03-training-and-experiments
+    tags: ["cloud-native", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2205.01853
+    file: papers/03-training-and-experiments/2205.01853-smlt-serverless-ml-framework.md
+  - arxiv_id: 2202.02326
+    arxiv_version: v1
+    title: "Towards Training Reproducible Deep Learning Models"
+    authors: ["Boyuan Chen", "Mingzhi Wen", "Yong Shi", "Dayi Lin", "Gopi Krishnan Rajbahadur", "Zhen Ming (Jack) Jiang"]
+    year: 2022
+    domain: 03-training-and-experiments
+    tags: ["reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2202.02326
+    file: papers/03-training-and-experiments/2202.02326-training-reproducible-deep-learning.md
   - arxiv_id: 2102.06919
     arxiv_version: v2
     title: "Asset Management in Machine Learning: A Survey"
@@ -280,6 +430,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2102.06919
     file: papers/03-training-and-experiments/2102.06919-asset-management-ml-survey.md
+  - arxiv_id: 2107.12322
+    arxiv_version: v1
+    title: "MLDev: Data Science Experiment Automation and Reproducibility Software"
+    authors: ["Anton Khritankov", "Nikita Pershin", "Nikita Ukhov", "Artem Ukhov"]
+    year: 2021
+    domain: 03-training-and-experiments
+    tags: ["reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2107.12322
+    file: papers/03-training-and-experiments/2107.12322-mldev-experiment-automation.md
+  - arxiv_id: 2006.02085
+    arxiv_version: v2
+    title: "A Scalable and Cloud-Native Hyperparameter Tuning System"
+    authors: ["Johnu George", "Ce Gao", "Richard Liu", "Hou Gang Liu", "Yuan Tang", "Ramdoot Pydipaty", "Amit Kumar Saha"]
+    year: 2020
+    domain: 03-training-and-experiments
+    tags: ["cloud-native"]
+    status: reviewed
+    url: https://arxiv.org/abs/2006.02085
+    file: papers/03-training-and-experiments/2006.02085-cloud-native-hyperparameter-tuning.md
   - arxiv_id: 2006.07484
     arxiv_version: v1
     title: "dagger: A Python Framework for Reproducible Machine Learning Experiment Orchestration"
@@ -330,6 +500,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2502.17378
     file: papers/04-pipeline-automation/2502.17378-ci-practices-ml-projects.md
+  - arxiv_id: 2505.13693
+    arxiv_version: v1
+    title: "HarmonE: A Self-Adaptive Approach to Architecting Sustainable MLOps"
+    authors: ["Hiya Bhatt", "Shaunak Biswas", "Srinivasan Rakhunathan", "Karthik Vaidhyanathan"]
+    year: 2025
+    domain: 04-pipeline-automation
+    tags: ["sustainability"]
+    status: reviewed
+    url: https://arxiv.org/abs/2505.13693
+    file: papers/04-pipeline-automation/2505.13693-harmone-self-adaptive-mlops.md
+  - arxiv_id: 2511.01850
+    arxiv_version: v1
+    title: "SmartMLOps Studio: Design of an LLM-Integrated IDE with Automated MLOps Pipelines for Model Development and Monitoring"
+    authors: ["Jiawei Jin", "Yingxin Su", "Xiaotong Zhu"]
+    year: 2025
+    domain: 04-pipeline-automation
+    tags: ["automated-retraining", "drift-detection", "reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2511.01850
+    file: papers/04-pipeline-automation/2511.01850-smartmlops-studio.md
   - arxiv_id: 2412.04657
     arxiv_version: v2
     title: "An Efficient Model Maintenance Approach for MLOps"
@@ -340,6 +530,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2412.04657
     file: papers/04-pipeline-automation/2412.04657-efficient-model-maintenance-mlops.md
+  - arxiv_id: 2403.07608
+    arxiv_version: v1
+    title: "Couler: Unified Machine Learning Workflow Optimization in Cloud"
+    authors: ["Xiaoda Wang", "Yuan Tang", "Tengda Guo", "Bo Sang", "Jingji Wu", "Jian Sha", "Ke Zhang", "Jiang Qian", "Mingjie Tang"]
+    year: 2024
+    domain: 04-pipeline-automation
+    tags: ["cloud-native", "cost-optimization", "industry", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2403.07608
+    file: papers/04-pipeline-automation/2403.07608-couler-workflow-optimization-cloud.md
   - arxiv_id: 2403.12199
     arxiv_version: v4
     title: "Empirical Analysis on CI/CD Pipeline Evolution in Machine Learning Projects"
@@ -380,6 +580,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2209.11453
     file: papers/04-pipeline-automation/2209.11453-mlops-practices-github.md
+  - arxiv_id: 2206.06957
+    arxiv_version: v2
+    title: "Continual-Learning-as-a-Service (CLaaS): On-Demand Efficient Adaptation of Predictive Models"
+    authors: ["Rudy Semola", "Vincenzo Lomonaco", "Davide Bacciu"]
+    year: 2022
+    domain: 04-pipeline-automation
+    tags: ["automated-retraining", "cloud-native"]
+    status: reviewed
+    url: https://arxiv.org/abs/2206.06957
+    file: papers/04-pipeline-automation/2206.06957-continual-learning-as-a-service.md
   - arxiv_id: 2202.03541
     arxiv_version: v1
     title: "On Continuous Integration / Continuous Delivery for Automated Deployment of Machine Learning Models using MLOps"
@@ -390,6 +600,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2202.03541
     file: papers/04-pipeline-automation/2202.03541-cicd-automated-deployment-mlops.md
+  - arxiv_id: 1903.05202
+    arxiv_version: v2
+    title: "Continual Learning in Practice"
+    authors: ["Tom Diethe", "Tom Borchert", "Eno Thereska", "Borja Balle", "Neil Lawrence"]
+    year: 2019
+    domain: 04-pipeline-automation
+    tags: ["automated-retraining"]
+    status: reviewed
+    url: https://arxiv.org/abs/1903.05202
+    file: papers/04-pipeline-automation/1903.05202-continual-learning-in-practice.md
   - arxiv_id: 1903.00278
     arxiv_version: v1
     title: "Continuous Integration of Machine Learning Models with ease.ml/ci: Towards a Rigorous Yet Practical Treatment"
@@ -420,6 +640,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2506.20657
     file: papers/05-deployment-and-serving/2506.20657-supersonic-cloud-native-ml-inferencing.md
+  - arxiv_id: 2406.14424
+    arxiv_version: v1
+    title: "CascadeServe: Unlocking Model Cascades for Inference Serving"
+    authors: ["Ferdi Kossmann", "Ziniu Wu", "Alex Turk", "Nesime Tatbul", "Lei Cao", "Samuel Madden"]
+    year: 2024
+    domain: 05-deployment-and-serving
+    tags: ["model-serving", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2406.14424
+    file: papers/05-deployment-and-serving/2406.14424-cascadeserve-inference-serving.md
+  - arxiv_id: 2409.05919
+    arxiv_version: v1
+    title: "KModels: Unlocking AI for Business Applications"
+    authors: ["Roy Abitbol", "Eyal Cohen", "Muhammad Kanaan", "Bhavna Agrawal", "Yingjie Li", "Anuradha Bhamidipaty", "Erez Bilgory"]
+    year: 2024
+    domain: 05-deployment-and-serving
+    tags: ["industry", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2409.05919
+    file: papers/05-deployment-and-serving/2409.05919-kmodels-business-applications.md
   - arxiv_id: 2407.03583
     arxiv_version: v1
     title: "Loki: A System for Serving ML Inference Pipelines with Hardware and Accuracy Scaling"
@@ -450,6 +690,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2403.00787
     file: papers/05-deployment-and-serving/2403.00787-reusable-mlops-hot-swappable-models.md
+  - arxiv_id: 2311.13587
+    arxiv_version: v1
+    title: "A Survey of Serverless Machine Learning Model Inference"
+    authors: ["Kamil Kojs"]
+    year: 2023
+    domain: 05-deployment-and-serving
+    tags: ["survey", "cost-optimization", "cloud-native"]
+    status: reviewed
+    url: https://arxiv.org/abs/2311.13587
+    file: papers/05-deployment-and-serving/2311.13587-serverless-ml-inference-survey.md
+  - arxiv_id: 2202.05057
+    arxiv_version: v1
+    title: "A VM/Containerized Approach for Scaling TinyML Applications"
+    authors: ["Meelis Lootus", "Kartik Thakore", "Sam Leroux", "Geert Trooskens", "Akshay Sharma", "Holly Ly"]
+    year: 2022
+    domain: 05-deployment-and-serving
+    tags: ["edge", "model-serving"]
+    status: reviewed
+    url: https://arxiv.org/abs/2202.05057
+    file: papers/05-deployment-and-serving/2202.05057-tinyml-vm-containerized-scaling.md
   - arxiv_id: 2203.10923
     arxiv_version: v2
     title: "TinyMLOps: Operational Challenges for Widespread Edge AI Adoption"
@@ -470,6 +730,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2106.03122
     file: papers/05-deployment-and-serving/2106.03122-modelci-e-continual-learning-serving.md
+  - arxiv_id: 2006.05096
+    arxiv_version: v1
+    title: "MLModelCI: An Automatic Cloud Platform for Efficient MLaaS"
+    authors: ["Huaizheng Zhang", "Yuanming Li", "Yizheng Huang", "Yonggang Wen", "Jianxiong Yin", "Kyle Guan"]
+    year: 2020
+    domain: 05-deployment-and-serving
+    tags: ["cloud-native", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2006.05096
+    file: papers/05-deployment-and-serving/2006.05096-mlmodelci-cloud-mlas-platform.md
   - arxiv_id: 2007.07366
     arxiv_version: v2
     title: "Serverless inferencing on Kubernetes"
@@ -510,6 +780,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/1612.03079
     file: papers/05-deployment-and-serving/1612.03079-clipper-prediction-serving.md
+  - arxiv_id: 2601.08928
+    arxiv_version: v1
+    title: "DriftGuard: A Hierarchical Framework for Concept Drift Detection and Remediation in Supply Chain Forecasting"
+    authors: ["Shahnawaz Alam", "Mohammed Abdul Rahman", "Bareera Sadeqa"]
+    year: 2026
+    domain: 06-monitoring-and-observability
+    tags: ["drift-detection", "automated-retraining", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2601.08928
+    file: papers/06-monitoring-and-observability/2601.08928-driftguard-concept-drift-framework.md
   - arxiv_id: 2611.23293
     arxiv_version: v1
     title: "Monitoring Machine Learning Systems in Production: A Multivocal Literature Review"
@@ -520,6 +800,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2611.23293
     file: papers/06-monitoring-and-observability/2611.23293-monitoring-ml-production-review.md
+  - arxiv_id: 2611.10313
+    arxiv_version: v1
+    title: "Multi-objective drift-aware MLOps agent for model retraining"
+    authors: ["Kumuda Valli V", "Anli Ji"]
+    year: 2026
+    domain: 06-monitoring-and-observability
+    tags: ["drift-detection", "automated-retraining", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2611.10313
+    file: papers/06-monitoring-and-observability/2611.10313-drift-aware-mlops-retraining-agent.md
   - arxiv_id: 2611.02251
     arxiv_version: v1
     title: "Retrain, Alert, or Rollback? A Three-Response Decision Framework for Production ML Under Concept Drift"
@@ -580,6 +870,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2509.25195
     file: papers/06-monitoring-and-observability/2509.25195-practitioner-perspectives-monitoring.md
+  - arxiv_id: 2311.09930
+    arxiv_version: v2
+    title: "A Framework for Monitoring and Retraining Language Models in Real-World Applications"
+    authors: ["Jaykumar Kasundra", "Claudia Schulz", "Melicaalsadat Mirsafian", "Stavroula Skylaki"]
+    year: 2023
+    domain: 06-monitoring-and-observability
+    tags: ["automated-retraining", "drift-detection", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2311.09930
+    file: papers/06-monitoring-and-observability/2311.09930-monitoring-retraining-language-models.md
   - arxiv_id: 2306.01977
     arxiv_version: v1
     title: "AlerTiger: Deep Learning for AI Model Health Monitoring at LinkedIn"
@@ -620,6 +920,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2108.13557
     file: papers/06-monitoring-and-observability/2108.13557-observability-production-ml-pipelines.md
+  - arxiv_id: 1908.04240
+    arxiv_version: v1
+    title: "Automatic Model Monitoring for Data Streams"
+    authors: ["Fábio Pinto", "Marco O. P. Sampaio", "Pedro Bizarro"]
+    year: 2019
+    domain: 06-monitoring-and-observability
+    tags: ["drift-detection", "industry", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/1908.04240
+    file: papers/06-monitoring-and-observability/1908.04240-automatic-model-monitoring-streams.md
+  - arxiv_id: 1902.02808
+    arxiv_version: v1
+    title: "ML Health: Fitness Tracking for Production Models"
+    authors: ["Sindhu Ghanta", "Sriram Subramanian", "Lior Khermosh", "Swaminathan Sundararaman", "Harshil Shah", "Yakov Goldberg", "Drew Roselli", "Nisha Talagala"]
+    year: 2019
+    domain: 06-monitoring-and-observability
+    tags: ["drift-detection", "industry"]
+    status: reviewed
+    url: https://arxiv.org/abs/1902.02808
+    file: papers/06-monitoring-and-observability/1902.02808-ml-health-fitness-tracking.md
   - arxiv_id: 2603.03341
     arxiv_version: v1
     title: "Ethical and Explainable AI in Reusable MLOps Pipelines"
@@ -640,6 +960,26 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2609.20016
     file: papers/07-governance-security-compliance/2609.20016-governance-as-code-eu-ai-act.md
+  - arxiv_id: 2604.13767
+    arxiv_version: v1
+    title: "Making AI Compliance Evidence Machine-Readable"
+    authors: ["Rodrigo Cilla Ugarte", "Miguel Ángel Patricio Guisado", "Antonio Berlanga de Jesús", "José Manuel Molina López"]
+    year: 2026
+    domain: 07-governance-security-compliance
+    tags: ["responsible-ai", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2604.13767
+    file: papers/07-governance-security-compliance/2604.13767-compliance-evidence-machine-readable.md
+  - arxiv_id: 2605.19755
+    arxiv_version: v1
+    title: "Operationalising Artificial Intelligence Bills of Materials (AIBOMs) for Verifiable AI Provenance and Lifecycle Assurance"
+    authors: ["Petar Radanliev", "Omar Santos", "Carsten Maple", "Kay Atefi"]
+    year: 2026
+    domain: 07-governance-security-compliance
+    tags: ["reproducibility", "responsible-ai"]
+    status: reviewed
+    url: https://arxiv.org/abs/2605.19755
+    file: papers/07-governance-security-compliance/2605.19755-aiboms-ai-provenance.md
   - arxiv_id: 2611.06961
     arxiv_version: v1
     title: "Operationalizing Responsible AI in MLOps and ML Production: A Systematic Literature Review"
@@ -700,6 +1040,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2510.26576
     file: papers/07-governance-security-compliance/2510.26576-zk-software-auditing-ai.md
+  - arxiv_id: 2406.14243
+    arxiv_version: v1
+    title: "AuditMAI: Towards An Infrastructure for Continuous AI Auditing"
+    authors: ["Laura Waltersdorfer", "Fajar J. Ekaputra", "Tomasz Miksa", "Marta Sabou"]
+    year: 2024
+    domain: 07-governance-security-compliance
+    tags: ["responsible-ai", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2406.14243
+    file: papers/07-governance-security-compliance/2406.14243-auditmai-continuous-ai-auditing.md
   - arxiv_id: 2410.02230
     arxiv_version: v2
     title: "Mitigating Downstream Model Risks via Model Provenance"
@@ -710,6 +1060,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2410.02230
     file: papers/07-governance-security-compliance/2410.02230-model-provenance-downstream-risks.md
+  - arxiv_id: 2405.13191
+    arxiv_version: v1
+    title: "Pragmatic auditing: a pilot-driven approach for auditing Machine Learning systems"
+    authors: ["Djalel Benbouzid", "Christiane Plociennik", "Laura Lucaj", "Mihai Maftei", "Iris Merget", "Aljoscha Burchardt", "Marc P. Hauer", "Abdeldjallil Naceri", "Patrick van der Smagt"]
+    year: 2024
+    domain: 07-governance-security-compliance
+    tags: ["responsible-ai", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2405.13191
+    file: papers/07-governance-security-compliance/2405.13191-pragmatic-auditing-ml-systems.md
   - arxiv_id: 2109.10870
     arxiv_version: v1
     title: "SoK: Machine Learning Governance"
@@ -720,6 +1080,36 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2109.10870
     file: papers/07-governance-security-compliance/2109.10870-ml-governance-sok.md
+  - arxiv_id: 2512.16455
+    arxiv_version: v4
+    title: "AI4EOSC: a Federated Cloud Platform for Artificial Intelligence in Scientific Research"
+    authors: ["Ignacio Heredia", "Álvaro López García", "Fernando Aguilar Gómez", "Diego Aguirre", "Caterina Alarcón Marín", "Khadijeh Alibabaei", "Lisana Berberi", "Miguel Caballer", "Amanda Calatrava", "Pedro Castro", "Alessandro Costantini", "Mario David", "Jaime Díez Stefan Dlugolinsky", "Borja Esteban Sanchis", "Giacinto Donvito", "Leonhard Duda", "Saúl Fernandez", "Andrés Heredia Canales", "Valentin Kozlov", "Sergio Langarita", "João Machado", "Germán Moltó", "Daniel San Martín", "Martin Šeleng", "Giang Nguyen", "Marcin Płóciennik", "Marta Obregón Ruiz", "Susana Rebolledo Ruiz", "Vicente Rodriguez", "Judith Sáinz-Pardo Díaz", "Viet Tran"]
+    year: 2025
+    domain: 08-platform-infrastructure
+    tags: ["cloud-native", "reproducibility", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2512.16455
+    file: papers/08-platform-infrastructure/2512.16455-ai4eosc-federated-cloud-platform.md
+  - arxiv_id: 2506.00352
+    arxiv_version: v1
+    title: "Enabling Secure and Ephemeral AI Workloads in Data Mesh Environments"
+    authors: ["Chinkit Patel", "Kee Siong Ng"]
+    year: 2025
+    domain: 08-platform-infrastructure
+    tags: ["cloud-native", "cost-optimization"]
+    status: reviewed
+    url: https://arxiv.org/abs/2506.00352
+    file: papers/08-platform-infrastructure/2506.00352-secure-ephemeral-ai-workloads.md
+  - arxiv_id: 2503.22754
+    arxiv_version: v1
+    title: "Model Lake: a New Alternative for Machine Learning Models Management and Governance"
+    authors: ["Moncef Garouani", "Franck Ravat", "Nathalie Valles-Parlangeau"]
+    year: 2025
+    domain: 08-platform-infrastructure
+    tags: ["model-registry", "reproducibility", "responsible-ai"]
+    status: reviewed
+    url: https://arxiv.org/abs/2503.22754
+    file: papers/08-platform-infrastructure/2503.22754-model-lake-management-governance.md
   - arxiv_id: 2509.22117
     arxiv_version: v2
     title: "The AI_INFN Platform: Artificial Intelligence Development in the Cloud"
@@ -770,6 +1160,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2311.04518
     file: papers/08-platform-infrastructure/2311.04518-ai-as-a-service-platforms-comparison.md
+  - arxiv_id: 2206.13655
+    arxiv_version: v1
+    title: "Deployment of ML Models using Kubeflow on Different Cloud Providers"
+    authors: ["Aditya Pandey", "Maitreya Sonawane", "Sumit Mamtani"]
+    year: 2022
+    domain: 08-platform-infrastructure
+    tags: ["cloud-native", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2206.13655
+    file: papers/08-platform-infrastructure/2206.13655-kubeflow-deployment-cloud-providers.md
   - arxiv_id: 2212.03332
     arxiv_version: v3
     title: "Edge Impulse: An MLOps Platform for Tiny Machine Learning"
@@ -810,6 +1210,16 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2110.01556
     file: papers/08-platform-infrastructure/2110.01556-shared-ml-clusters-campus.md
+  - arxiv_id: 2110.07554
+    arxiv_version: v8
+    title: "Looper: An end-to-end ML platform for product decisions"
+    authors: ["Igor L. Markov", "Hanson Wang", "Nitya Kasturi", "Shaun Singh", "Sze Wai Yuen", "Mia Garrard", "Sarah Tran", "Yin Huang", "Zehui Wang", "Igor Glotov", "Tanvi Gupta", "Boshuang Huang", "Peng Chen", "Xiaowen Xie", "Michael Belkin", "Sal Uryasev", "Sam Howie", "Eytan Bakshy", "Norm Zhou"]
+    year: 2021
+    domain: 08-platform-infrastructure
+    tags: ["industry", "case-study", "feature-store"]
+    status: reviewed
+    url: https://arxiv.org/abs/2110.07554
+    file: papers/08-platform-infrastructure/2110.07554-looper-end-to-end-ml-platform.md
   - arxiv_id: 1909.06526
     arxiv_version: v1
     title: "FfDL: A Flexible Multi-tenant Deep Learning Platform"
@@ -820,6 +1230,36 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/1909.06526
     file: papers/08-platform-infrastructure/1909.06526-ffdl-multitenant-deep-learning-platform.md
+  - arxiv_id: 2608.11166
+    arxiv_version: v2
+    title: "Agentic Configuration Management (ACM): A Reference Configuration Model for Governed Agentic Systems"
+    authors: ["Audrey Quessada-Vial"]
+    year: 2026
+    domain: 09-llmops
+    tags: ["prompt-management", "responsible-ai", "reproducibility"]
+    status: reviewed
+    url: https://arxiv.org/abs/2608.11166
+    file: papers/09-llmops/2608.11166-agentic-configuration-management.md
+  - arxiv_id: 2603.15676
+    arxiv_version: v2
+    title: "Automated Self-Testing as a Quality Gate: Evidence-Driven Release Management for LLM Applications"
+    authors: ["Alexandre Cristovão Maiorano"]
+    year: 2026
+    domain: 09-llmops
+    tags: ["llm-evaluation", "case-study"]
+    status: reviewed
+    url: https://arxiv.org/abs/2603.15676
+    file: papers/09-llmops/2603.15676-automated-self-testing-quality-gate.md
+  - arxiv_id: 2611.03725
+    arxiv_version: v1
+    title: "From Logs to Faults: Reference-Free Fault Localization for Retrieval-Augmented Generation Pipelines"
+    authors: ["Hira Naveed", "Scott Barnett", "Stefanus Kurniawan", "John Grundy", "Chetan Arora", "Hourieh Khalajzadeh", "Omar Haggag"]
+    year: 2026
+    domain: 09-llmops
+    tags: ["rag-operations", "llm-evaluation"]
+    status: reviewed
+    url: https://arxiv.org/abs/2611.03725
+    file: papers/09-llmops/2611.03725-rag-fault-localization-logs.md
   - arxiv_id: 2603.27355
     arxiv_version: v2
     title: "LLM Readiness Harness: Evaluation, Observability, and CI Gates for LLM/RAG Applications"
@@ -920,3 +1360,13 @@ papers:
     status: reviewed
     url: https://arxiv.org/abs/2409.19019
     file: papers/09-llmops/2409.19019-ragprobe-evaluating-rag-applications.md
+  - arxiv_id: 2409.03346
+    arxiv_version: v1
+    title: "Sketch: A Toolkit for Streamlining LLM Operations"
+    authors: ["Xin Jiang", "Xiang Li", "Wenjia Ma", "Xuezhi Fang", "Yiqun Yao", "Naitong Yu", "Xuying Meng", "Peng Han", "Jing Li", "Aixin Sun", "Yequan Wang"]
+    year: 2024
+    domain: 09-llmops
+    tags: ["prompt-management", "llm-evaluation"]
+    status: reviewed
+    url: https://arxiv.org/abs/2409.03346
+    file: papers/09-llmops/2409.03346-sketch-llm-operations-toolkit.md
