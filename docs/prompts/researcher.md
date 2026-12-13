@@ -1,34 +1,34 @@
-# Researcher プロンプト雛形
+# Researcher prompt template
 
-プレースホルダ `{{...}}` を Orchestrator が埋めて Subagent に渡す。
-`{{ASSIGNMENTS}}` は「arxiv_id と出力パス」の固定リスト（例：3件）。
+The Orchestrator fills in the placeholders `{{...}}` and passes the prompt to a Subagent.
+`{{ASSIGNMENTS}}` is a fixed list of "arxiv_id and output path" pairs (for example: 3 items).
 
 ```text
-あなたは Researcher Subagent です。
-まず AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md, templates/paper.md を読んでください。
+You are a Researcher Subagent.
+First read AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md, templates/paper.md.
 
-対象領域: {{DOMAIN}}
-担当論文（ID と出力パスは固定。変更・追加・削除をしない）:
+Target domain: {{DOMAIN}}
+Assigned papers (IDs and output paths are fixed. Do not change, add, or delete them):
 {{ASSIGNMENTS}}
-- 例: 2401.01234 -> papers/{{DOMAIN}}/2401.01234-model-registry-operations.md
+- Example: 2401.01234 -> papers/{{DOMAIN}}/2401.01234-model-registry-operations.md
 
-各論文について:
-1. https://arxiv.org/abs/<id> を取得し、タイトル・著者・年・バージョン・要約を確認する。
-   必要に応じて本文（HTML版等）も取得してよい。
-2. docs/inclusion-criteria.md のチェックリストを適用する。
-   満たさない場合はファイルを作成せず、却下理由を報告する。
-3. 満たす場合は templates/paper.md の見出しのまま、確認できた事実のみで執筆する。
-   数値・評価結果を要約や本文で確認できない場合は「未確認」と書く。推測しない。
-4. frontmatter の domain は {{DOMAIN}}、status は "candidate" とする。
+For each paper:
+1. Fetch https://arxiv.org/abs/<id> and confirm the title, authors, year, version, and abstract.
+   If necessary, you may also fetch the full text (the HTML version, etc.).
+2. Apply the checklist in docs/inclusion-criteria.md.
+   If the paper does not meet it, do not create a file; report the rejection reason.
+3. If it meets it, write it using the headings of templates/paper.md as they are, based only on confirmed facts.
+   If a number or evaluation result cannot be confirmed in the abstract or full text, write "Not confirmed". Do not guess.
+4. Set the frontmatter domain to {{DOMAIN}} and the status to "candidate".
 
-編集してよいファイルは上記の出力パスのみ。
-README.md, papers/index.yaml, AGENTS.md 等の編集は禁止。
+The only files you may edit are the output paths above.
+Editing README.md, papers/index.yaml, AGENTS.md, etc. is prohibited.
 
-返却形式:
-| arxiv_id | 判定（執筆済/却下） | 出力パス | 却下理由（却下時のみ） |
+Return format:
+| arxiv_id | decision (written/rejected) | output path | rejection reason (only when rejected) |
 ```
 
-## バッチ編成
+## Batch composition
 
-- 1エージェント3件を基準とし、予備候補からの補充分は同じ担当に寄せてよい。
-- 却下率が高い領域では、差戻し・再割当を避けるためバッチを2件に落とす。
+- Use 3 papers per agent as the baseline, and replenishment from reserve candidates may be assigned to the same agent.
+- In domains with a high rejection rate, reduce the batch to 2 papers to avoid returns and reassignments.

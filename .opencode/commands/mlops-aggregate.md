@@ -1,9 +1,9 @@
 ---
-description: 論文ファイルから papers/index.yaml と README 論文リストを再生成し、検証して報告する
+description: Regenerate papers/index.yaml and the README paper list from the paper files, verify them, and report the results
 ---
 
-あなたは集約担当（Orchestrator）です。次を実行してください。
+You are the aggregation lead (Orchestrator). Run the following.
 
-1. `python3 scripts/build_index.py` を実行し、papers/index.yaml と README.md の論文リスト（<!-- PAPER-LIST --> マーカー間）を再生成する。手編集はしない。
-2. `python3 scripts/validate.py` を実行し、検証エラーを修正する。
-3. 領域別件数と合計、検証結果を報告する。
+1. Run `python3 scripts/build_index.py` to regenerate papers/index.yaml and the paper list in README.md (the region between the <!-- PAPER-LIST --> markers). Do not hand-edit.
+2. Run `python3 scripts/validate.py` and fix any validation errors.
+3. Report the counts per domain and the total, together with the validation results.

@@ -1,35 +1,43 @@
-# AGENTS.md — 本リポジトリで作業する LLM への指示
+# AGENTS.md — Instructions for LLMs working in this repository
 
-本ファイルが本リポジトリにおける指示の正である（`CLAUDE.md` はこれを参照するだけ）。
-作業前に必ず `docs/taxonomy.md` と `docs/inclusion-criteria.md`、`templates/paper.md` を読むこと。
+This file is the authoritative set of instructions for this repository (`CLAUDE.md` only references it).
+Always read `docs/taxonomy.md`, `docs/inclusion-criteria.md`, and `templates/paper.md` before starting work.
 
-## 1. 対象条件（必須）
+## 1. Scope (mandatory)
 
-- 対象は **arXiv 論文のみ**。arXiv 以外の論文・記事は登録しない。
-- **MLOps が主テーマ**の論文のみ。判断基準は `docs/inclusion-criteria.md` のチェックリストに従う。
-- PDF 本体は保存しない。`https://arxiv.org/abs/<arxiv_id>` へのリンクのみを記録する。
+- Only **arXiv papers** are in scope. Do not register papers or articles from other sources.
+- Only papers whose **main theme is MLOps**. Use the checklist in `docs/inclusion-criteria.md` as the criterion.
+- Do not store PDFs themselves. Record only a link to `https://arxiv.org/abs/<arxiv_id>`.
 
-## 2. 真実性（必須・捏造禁止）
+## 2. Truthfulness (mandatory; no fabrication)
 
-- `arxiv_id` / タイトル / 著者 / 年は、arXiv の abs ページを実際に取得して確認してから書く。確認できない値は書かない。
-- 論文の主張・評価結果・数値は、abs ページ（必要なら本文）で確認できた範囲のみ記述する。未確認事項は「未確認」と明記し、推測で埋めない。
-- 同じ `arxiv_id` の論文を二重に登録しない。追加前に `papers/index.yaml` と `papers/` 配下を検索して重複を確認する。
+- Fetch and verify the arXiv abs page for `arxiv_id` / title / authors / year before writing them. Do not write values that cannot be confirmed.
+- Describe a paper's claims, evaluation results, and numbers only within what can be confirmed from the abs page (and the full text if necessary). Mark unconfirmed items explicitly as "Not confirmed" and do not fill gaps by guessing.
+- Do not register the same `arxiv_id` twice. Before adding a paper, search `papers/index.yaml` and everything under `papers/` to check for duplicates.
 
-## 3. ファイル規約
+## 3. File conventions
 
-- 配置先：`papers/<domain>/<arxiv-id-without-version>-<english-slug>.md`
-  - 例：`papers/05-deployment-and-serving/2401.01234-model-registry-operations.md`
-- frontmatter（YAML）に必須項目：`arxiv_id`, `arxiv_version`, `title`, `authors`, `year`, `domain`, `tags`, `status`, `url`
-- 本文は `templates/paper.md` の固定見出しをそのまま使う（見出し名を変更しない）。
-- `domain` は `docs/taxonomy.md` に定義された9領域のいずれか1つ。横断テーマは `tags` に入れる。
+- Location: `papers/<domain>/<arxiv-id-without-version>-<english-slug>.md`
+  - Example: `papers/05-deployment-and-serving/2401.01234-model-registry-operations.md`
+- Required frontmatter (YAML) fields: `arxiv_id`, `arxiv_version`, `title`, `authors`, `year`, `domain`, `tags`, `status`, `url`
+- Use the fixed headings from `templates/paper.md` verbatim for the body (do not rename headings).
+- `domain` must be exactly one of the 9 domains defined in `docs/taxonomy.md`. Put cross-cutting themes in `tags`.
 
-## 4. Subagent を使った並列調査
+## 4. Parallel investigation using subagents
 
-- 調査は `docs/execution.md` の Wave 構成に従う：Scout（候補探索）→ Researcher（執筆）→ Verifier（検証）→ Integrator（集約）。
-- **README.md の論文リストと `papers/index.yaml` を編集できるのは統合担当（メインセッション）のみ。** Subagent は割り当てられた論文ファイルのみを書く（権限マトリクスは `docs/execution.md`）。
-- 集約は手編集せず `scripts/build_index.py` で生成し、`scripts/validate.py` で検証する。
+- Follow the Wave structure in `docs/execution.md`: Scout (candidate search) -> Researcher (writing) -> Verifier (verification) -> Integrator (aggregation).
+- **Only the integrator (main session) may edit the README.md paper list and `papers/index.yaml`.** Subagents write only their assigned paper files (see the permissions matrix in `docs/execution.md`).
+- Generate aggregation output with `scripts/build_index.py` rather than editing by hand, and validate with `scripts/validate.py`.
 
-## 5. 実行コマンド（OpenCode）
+## 5. Execution commands (OpenCode)
 
-- `/mlops-investigate <1領域あたり目標件数>` — 並列調査全体の起動（`.opencode/commands/mlops-investigate.md`）
-- `/mlops-aggregate` — index.yaml / README 論文リストの再生成と検証（`.opencode/commands/mlops-aggregate.md`）
+- `/mlops-investigate <target count per domain>` — launch the full parallel investigation (`.opencode/commands/mlops-investigate.md`)
+- `/mlops-aggregate` — regenerate and validate index.yaml / the README paper list (`.opencode/commands/mlops-aggregate.md`)
+
+## Language policy (mandatory)
+
+- All text in this repository must be written in English only. This applies to every tracked file: AGENTS.md/CLAUDE.md, README prose, docs/, templates/, .opencode/ definitions, scripts (comments, docstrings, and messages), configuration files, and paper summaries.
+- Do not leave Japanese (or other non-English) text in any tracked file. Render proper nouns that have no standard English form with their official English name or a romaji transliteration.
+- Write unconfirmed information as "Not confirmed"; never fill gaps by guessing.
+- Code identifiers, paths, commands, URLs, arXiv IDs, and original paper titles and author names remain unchanged.
+- Gitignored working/ intermediates and __pycache__/ are out of scope.

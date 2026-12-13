@@ -1,4 +1,4 @@
-# 作業用の中間ファイル
+# Working intermediate files
 working/
 
 # Python
@@ -9,13 +9,13 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# 環境変数・秘密鍵（誤コミット防止）
+# Environment variables and secret keys (prevent accidental commits)
 .env
 .env.*
 *.pem
 *.key
 
-# OS・エディタ固有ファイル
+# OS- and editor-specific files
 .DS_Store
 Thumbs.db
 .vscode/
