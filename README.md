@@ -1,19 +1,18 @@
 # MLOps Paper Investigation
 
-MLOps を主テーマとする **arXiv 論文のみ**（オープンアクセス）を調査し、要約を整理・蓄積するリポジトリ。
-本リポジトリは LLM（Claude Code / OpenCode 等）が参照・編集することを前提として設計されている。指示の正は `AGENTS.md`。
+MLOps（Machine Learning Operations）を主テーマとする arXiv 論文を調査し、領域ごとに要約・整理しているリポジトリです。
 
-## 対象範囲
+## 収集方針
 
-- MLOps（MLの運用・ライフサイクル管理）が主テーマの論文のみ。モデルの精度向上が主目的の論文は対象外（詳細は `docs/inclusion-criteria.md`）。
-- 発行元は **arXiv のみ**。arXiv 以外（会議・ジャーナル・ブログ等）は対象外。
-- PDF 本体は同梱せず、arXiv ページへのリンクと要約のみを記録する。
+- **対象テーマ**: ML システムの運用・ライフサイクル管理（MLOps）を主テーマとする論文を対象としています。モデル単体の精度向上のみを目的とした論文は対象外です（基準の詳細は [docs/inclusion-criteria.md](docs/inclusion-criteria.md)）。
+- **対象ソース**: 誰でもアクセスできる **arXiv** 公開論文のみを対象としています。
+- **記録形式**: PDF 本体は含めず、arXiv ページへのリンクと要約ノートのみを管理しています。
 
-## 領域（primary domain）
+## カテゴリ分類
 
-論文は MLOps ライフサイクル順の9領域に分類する。定義・境界例は `docs/taxonomy.md`。
+論文は MLOps のライフサイクルに沿って9つの領域に分類しています。各領域の定義や分類基準は [docs/taxonomy.md](docs/taxonomy.md) にまとめています。
 
-| dir | 領域 |
+| ディレクトリ | 領域 |
 |---|---|
 | `01-foundations` | 総論・フレームワーク |
 | `02-data-and-features` | データ・特徴量管理 |
@@ -25,16 +24,10 @@ MLOps を主テーマとする **arXiv 論文のみ**（オープンアクセス
 | `08-platform-infrastructure` | 基盤・プラットフォーム |
 | `09-llmops` | LLMOps（生成AI運用） |
 
-## 調査の実行方法
+## まず読む30編（Best Paper 30）
 
-OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`/mlops-investigate 5`）で、Subagent を最大限並列化した調査を実行する。
-役割分担・Wave 構成・書き込み権限は `docs/execution.md`、検証と一覧更新は `/mlops-aggregate` コマンドを参照。
-
-## Best Paper 30（まず読む30編）
-
-登録済み272件から、**領域バランス**と**実務有用性**を基準に選んだ、最初に読むべき30編。
-配分は 01:4件 / 02:3件 / 03:3件 / 04:3件 / 05:4件 / 06:3件 / 07:3件 / 08:3件 / 09:4件。
-番号はライフサイクル順（01→09）の読む順であり、優劣順ではない。各選定理由は本リポジトリの要約ファイル（概要・実務への含意）で確認できた範囲のみに基づく（引用数等の外部指標は使わない）。数値は著者ら報告の範囲であり、自組織への適用可否は個別検証が前提。arXiv 論文は査読前であり得る点に留意。
+収録している論文の中から、領域のバランスと実務での参考になりやすさを基準に選んだ30編です（各領域3〜4編）。
+番号はライフサイクル順（01→09）に並べており、優劣を示すものではありません。なお、記載している数値は各論文での報告値であり、arXiv 論文には査読前のものも含まれる点にご留意ください。
 
 | # | 論文 | 年 | 領域 | 選定理由（実務有用性） | 詳細 |
 |---|---|---|---|---|---|
@@ -420,8 +413,9 @@ OpenCode では `/mlops-investigate <1領域あたりの目標件数>`（例：`
 | 2023 | (Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs | Wanqin Ma 他 | [2311.11123](https://arxiv.org/abs/2311.11123) | [詳細](papers/09-llmops/2311.11123-prompt-regression-testing-llm-apis.md) |
 <!-- PAPER-LIST:END -->
 
-## ファイル規約（概要）
+## リポジトリ構成と管理方法
 
-- 1論文1ファイル：`papers/<domain>/<arxiv-id>-<slug>.md`（YAML frontmatter + 固定見出しの要約）
-- `papers/index.yaml` は各論文ファイルの frontmatter から生成する機械可読インデックス（生成物のため手編集しない）
-- 論文追加手順は `docs/workflow.md`
+- **論文ノート**: `papers/<domain>/<arxiv-id>-<slug>.md` の形式で1論文1ファイルとして管理しています（テンプレートは [templates/paper.md](templates/paper.md)）。
+- **インデックス**: `papers/index.yaml` および本 README の論文リストは、`python3 scripts/build_index.py` で各ファイルのフロントマターから自動生成しています。
+- **整合性チェック**: 重複や必須項目の抜け漏れは `python3 scripts/validate.py` で確認しています。
+- **追加手順**: 新しい論文を追加する際の手順は [docs/workflow.md](docs/workflow.md) にまとめています。
