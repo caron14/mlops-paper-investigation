@@ -10,41 +10,41 @@ status: "candidate"
 url: "https://arxiv.org/abs/0000.00000"
 ---
 
-# <論文タイトル>
+# <Paper title>
 
 - arXiv: <https://arxiv.org/abs/0000.00000>
-- 対象領域: `05-deployment-and-serving`（デプロイ・推論提供）
+- Domain: `05-deployment-and-serving` (Deployment and Serving)
 
-## 1. 概要 (Summary)
+## 1. Summary
 
-（2〜4文で要約。確認できた範囲のみ書く。）
+(Summarize in 2-4 sentences. Write only within the confirmed scope.)
 
-## 2. 研究課題と動機 (Motivation)
+## 2. Motivation
 
-## 3. 対象とする MLOps 課題 (Problem)
+## 3. Problem
 
-（ライフサイクルのどの運用課題か。）
+(Which operational issue in the lifecycle is this?)
 
-## 4. 手法 (Approach)
+## 4. Approach
 
-（提案手法・システム構成。図はテキストで記述する。）
+(Proposed method / system architecture. Describe figures in text.)
 
-## 5. ライフサイクル上の位置づけ (Lifecycle Position)
+## 5. Lifecycle Position
 
-（上流・下流との関係、他領域との接続。）
+(Relationship to upstream and downstream stages, and connections to other domains.)
 
-## 6. 評価と結果 (Evaluation)
+## 6. Evaluation
 
-（評価方法と確認できた数値のみ。未確認の数値は書かない。）
+(Evaluation method and only confirmed numbers. Do not write unconfirmed numbers.)
 
-## 7. 貢献と新規性 (Contributions)
+## 7. Contributions
 
-## 8. 限界と前提条件 (Limitations)
+## 8. Limitations
 
-（arXiv 論文は査読前であり得る旨も含め、前提を明記する。）
+(State assumptions explicitly, including that arXiv papers may not yet have been peer-reviewed.)
 
-## 9. 実務への含意 (Practical Implications)
+## 9. Practical Implications
 
-## 10. 関連論文 (Related)
+## 10. Related
 
-（同一リポジトリ内の関連ファイルへの相対リンク。なければ「なし」。）
+(Relative links to related files in the same repository. If none, write "none".)

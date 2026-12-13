@@ -1,36 +1,36 @@
-# 採用基準 (inclusion criteria)
+# Inclusion criteria
 
-## 必須条件（すべて満たすもののみ登録する）
+## Mandatory requirements (register only items satisfying all of them)
 
-1. **arXiv 論文である**：`https://arxiv.org/abs/<id>` で実在を確認でき、誰でもアクセス可能である。
-2. **MLOps が主テーマである**：論文の主貢献が ML システムのライフサイクル運用（構築・提供・監視・改善）に関わる手法・枠組み・システム・調査である。
-3. **重複しない**：同じ `arxiv_id` が `papers/index.yaml` に既に存在しない。
+1. **It is an arXiv paper**: its existence can be confirmed at `https://arxiv.org/abs/<id>`, and it is accessible to anyone.
+2. **MLOps is the main theme**: the paper's main contribution is a method, framework, system, or survey concerning lifecycle operations (building, serving, monitoring, and improving) of ML systems.
+3. **It is not a duplicate**: the same `arxiv_id` does not already exist in `papers/index.yaml`.
 
-## チェックリスト（abs ページのタイトル・要約で判定する）
+## Checklist (judge using the title and abstract on the abs page)
 
-- [ ] 貢献対象が「モデルそのものの学習・推論精度」ではなく「MLパイプライン/プラットフォームの運用」か？
-- [ ] 運用段階（データ→学習→デプロイ→監視→改善）のいずれか、または横断する運用課題が明示されているか？
-- [ ] 単なる適用事例（あるドメインの予測タスクに ML を使っただけ）ではないか？
+- [ ] Is the contribution target "operations of the ML pipeline/platform," rather than "the learning/inference accuracy of the model itself"?
+- [ ] Is an operational stage (data -> training -> deployment -> monitoring -> improvement), or an operational issue cutting across stages, stated explicitly?
+- [ ] Is it not merely an application case (only using ML for some domain's prediction task)?
 
-## 除外例
+## Exclusion examples
 
-- 新しいニューラルネットワーク構造・アーキテクチャの提案（デプロイ可能性への言及のみ含むものを含む）
-- 医療・金融等の個別ドメインの予測モデルで、運用手法の貢献がないもの
-- MLflow 等のツールを「使っただけ」で、運用手法自体が貢献でないもの
-- arXiv 以外の会議・ジャーナル・企業ブログ・ホワイトペーパー（オープンアクセスでも対象外）
-- ドリフト検知など、運用ループに接続しない純粋な検知アルゴリズム論文（`06` の対象は運用化された監視システムに限る）
+- Proposals of new neural network structures/architectures (including those that only mention deployability)
+- Prediction models for individual domains such as medicine or finance, with no contribution of operational methods
+- Merely "using" tools such as MLflow, where the operational method itself is not the contribution
+- Conferences, journals, corporate blogs, and white papers other than arXiv (out of scope even if open access)
+- Pure detection-algorithm papers, such as drift detection, that do not connect to an operations loop (the target of `06` is limited to operationalized monitoring systems)
 
-## 検索式の例（Scout の起点）
+## Example search queries (starting point for Scout)
 
-arXiv 上で次を組み合わせて検索し、abs ページで上記チェックを行う。
-機械的回収には `scripts/arxiv_search.py`（arXiv API）も使える（`docs/execution.md` 参照）。その結果は候補であり、abs ページでの検証と上記チェックリストの判定を経てから採用する。
+Search arXiv by combining the following, and apply the checklist above on the abs page.
+Mechanical collection can also use `scripts/arxiv_search.py` (arXiv API) (see `docs/execution.md`). Its results are only candidates; adopt them only after verification on the abs page and judgment against the checklist above.
 
-- 全体：`all:"MLOps"`, `all:"ModelOps"`, `all:"machine learning operations"`, `all:"ML pipeline" operations`
-- 領域別：`feature store`, `continuous training`, `model monitoring`, `model registry`, `experiment tracking`,
-  `ML governance`, `LLMOps`, `large language model operations`, `model serving deployment` 等
-  （領域ごとの推奨クエリは `docs/execution.md` の Scout 割当表を参照）
+- Overall: `all:"MLOps"`, `all:"ModelOps"`, `all:"machine learning operations"`, `all:"ML pipeline" operations`
+- By domain: `feature store`, `continuous training`, `model monitoring`, `model registry`, `experiment tracking`,
+  `ML governance`, `LLMOps`, `large language model operations`, `model serving deployment`, etc.
+  (for the recommended query for each domain, see the Scout assignment table in `docs/execution.md`)
 
-## ライセンスについて
+## About licensing
 
-arXiv 公開は「誰でも読める」ことを意味するが、再配布ライセンスは論文ごとに異なる。
-本リポジトリは本文・PDFを同梱せずリンクのみを記録するため、この問題を回避している。
+Publication on arXiv means that anyone can read the paper, but redistribution licenses differ from paper to paper.
+This repository avoids this problem because it does not bundle paper bodies or PDFs and records only links.

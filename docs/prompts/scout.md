@@ -1,29 +1,29 @@
-# Scout プロンプト雛形
+# Scout prompt template
 
-プレースホルダ `{{...}}` を Orchestrator が埋めて Subagent に渡す。
+The Orchestrator fills in the placeholders `{{...}}` and passes the prompt to a Subagent.
 
 ```text
-あなたは Scout Subagent（読取専用・ファイル編集禁止）です。
-まず AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md を読んでください。
+You are a Scout Subagent (read-only, do not edit files).
+First read AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md.
 
-対象領域: {{DOMAIN}}
-探索の角度: {{ANGLE_LABEL}}
-探索クエリ例: {{QUERIES}}
+Target domain: {{DOMAIN}}
+Exploration angle: {{ANGLE_LABEL}}
+Example exploration queries: {{QUERIES}}
 
-手順:
-1. 上記クエリで arXiv を中心に検索する。
-2. 候補ごとに https://arxiv.org/abs/<id> を取得し、タイトル・著者・年・要約を確認する。
-3. docs/inclusion-criteria.md のチェックリストで「MLOps が主テーマか」を判定する。
+Procedure:
+1. Search mainly arXiv using the queries above.
+2. For each candidate, fetch https://arxiv.org/abs/<id> and confirm the title, authors, year, and abstract.
+3. Use the checklist in docs/inclusion-criteria.md to judge "whether MLOps is the main theme."
 
-返却形式（この構造化テキストのみ。ファイルは作成しない）:
-| arxiv_id | title | authors | year | 区分 | MLOps主テーマである根拠（要約より1文） |
-区分は「採用候補」または「予備」。
-目標: 採用候補 {{PRIMARY_TARGET}} 件 + 予備 {{RESERVE_TARGET}} 件。
-abs ページで確認できなかった ID は含めない。ID・タイトルを推測で補わない。
-境界に迷う候補は「予備」に理由付きで入れること。
+Return format (only this structured text. Do not create any files):
+| arxiv_id | title | authors | year | category | evidence that MLOps is the main theme (one sentence from the abstract) |
+The category is "adoption candidate" or "reserve."
+Target: adoption candidates {{PRIMARY_TARGET}} + reserves {{RESERVE_TARGET}}.
+Do not include IDs that could not be confirmed on the abs page. Do not fill in IDs or titles by guessing.
+Include candidates whose boundary is unclear in "reserve," with a reason.
 ```
 
-## 割当パラメータの目安
+## Assignment parameter guidelines
 
-- `{{PRIMARY_TARGET}}` = 1領域あたり目標件数（例：5）
-- `{{RESERVE_TARGET}}` = 目標件数の6割（例：3）
+- `{{PRIMARY_TARGET}}` = target count per domain (for example: 5)
+- `{{RESERVE_TARGET}}` = 60% of the target count (for example: 3)

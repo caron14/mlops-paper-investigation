@@ -1,28 +1,28 @@
-# 領域定義 (taxonomy)
+# Domain definitions (taxonomy)
 
-各論文は primary domain を1つだけ持ち、配置先は `papers/<domain>/` とする。
-primary domain は「論文の主貢献が、MLOps ライフサイクルのどの運用課題を対象とするか」で決める。
-横断的なテーマ（survey, case-study 等）はディレクトリではなく `tags` で表す。
+Each paper has exactly one primary domain, and its location is `papers/<domain>/`.
+The primary domain is decided by "which operational issue in the MLOps lifecycle the paper's main contribution addresses."
+Cross-cutting themes (survey, case-study, etc.) are represented with `tags`, not directories.
 
-| dir | 領域 | 対象とする運用課題 | 対象外の境界例 |
+| dir | Domain | Operational issues addressed | Out-of-scope boundary examples |
 |---|---|---|---|
-| `01-foundations` | 総論・フレームワーク | サーベイ、ライフサイクル定義、リファレンスアーキテクチャ、成熟度モデル | 特定段階に偏る論文（該当領域へ） |
-| `02-data-and-features` | データ・特徴量管理 | ML用データパイプライン運用、データ版管理・系統、データ品質ゲート、Feature Store の運用 | ML運用文脈のない汎用データ基盤論文 |
-| `03-training-and-experiments` | 学習・実験管理 | 実験トラッキング、再現性、学習オーケストレーション、ハイパーパラメータ運用 | 学習アルゴリズム自体の提案（精度改善が主） |
-| `04-pipeline-automation` | パイプライン自動化・継続学習 | CI/CD/CT、ワークフロー自動化、再学習トリガ、AutoMLOps的な自動化 | AutoML の探索手法のみで運用自動化に触れないもの |
-| `05-deployment-and-serving` | デプロイ・推論提供 | モデルレジストリ、パッケージング、デプロイ戦略、serving 運用 | モデル軽量化などのモデル側手法のみ |
-| `06-monitoring-and-observability` | 監視・可観測性 | 性能監視、ドリフト検知の運用化、アラート、再学習ループへの接続 | 検知精度のみの古典的ドリフト検知論文 |
-| `07-governance-security-compliance` | ガバナンス・セキュリティ・準拠 | 監査・準拠ゲート、系統管理、セキュリティ/プライバシ運用、責任あるAIの運用化 | 倫理原則の提言のみで運用手法がないもの |
-| `08-platform-infrastructure` | 基盤・プラットフォーム | MLプラットフォーム基盤、cloud-native / Kubernetes / IaC、スケーリング運用 | 特定サービスの利用記以外で汎用インフラの一般論 |
-| `09-llmops` | LLMOps | LLM/RAG の版管理、プロンプト運用、評価運用、LLMパイプラインの運用・提供 | LLMアプリ自体の性能改善（運用貢献なし） |
+| `01-foundations` | Foundations and Frameworks | Surveys, lifecycle definitions, reference architectures, maturity models | Papers biased toward a specific stage (place them in the corresponding domain) |
+| `02-data-and-features` | Data and Feature Management | ML data pipeline operations, data versioning and lineage, data quality gates, Feature Store operations | Generic data infrastructure papers with no ML operations context |
+| `03-training-and-experiments` | Training and Experiment Management | Experiment tracking, reproducibility, training orchestration, hyperparameter operations | Proposals of training algorithms themselves (where improving accuracy is the main aim) |
+| `04-pipeline-automation` | Pipeline Automation and Continuous Training | CI/CD/CT, workflow automation, retraining triggers, automation such as AutoMLOps | Items that are only AutoML search methods and do not touch on operational automation |
+| `05-deployment-and-serving` | Deployment and Serving | Model registries, packaging, deployment strategies, serving operations | Model-side methods only, such as model lightweighting |
+| `06-monitoring-and-observability` | Monitoring and Observability | Performance monitoring, operationalizing drift detection, alerts, connection to the retraining loop | Classical drift detection papers concerned only with detection accuracy |
+| `07-governance-security-compliance` | Governance, Security, and Compliance | Audit and compliance gates, lineage management, security/privacy operations, operationalizing responsible AI | Items that are only recommendations about ethical principles, with no operational methods |
+| `08-platform-infrastructure` | Platform Infrastructure | ML platform infrastructure, cloud-native / Kubernetes / IaC, scaling operations | Generalities about generic infrastructure, other than accounts of using a particular service |
+| `09-llmops` | LLMOps | Version management for LLMs/RAG, prompt operations, evaluation operations, operations and serving of LLM pipelines | Improving the performance of the LLM application itself (no operations contribution) |
 
-## タグ一覧（横断テーマ）
+## Tag list (cross-cutting themes)
 
 `survey`, `case-study`, `industry`, `maturity-model`, `sustainability`, `cost-optimization`,
 `edge`, `cloud-native`, `reproducibility`, `responsible-ai`, `automated-retraining`,
 `feature-store`, `model-registry`, `drift-detection`, `llm-evaluation`, `rag-operations`
 
-## 領域の新設・変更
+## Creating or changing domains
 
-- 新領域は「同種の論文が複数あり、タグでは表現できない」場合のみ本ファイルに定義して新設する。
-- 一度論文を配置した領域名は変更しない（変更する場合は全ファイルの移設と frontmatter 更新を同時に行う）。
+- Create a new domain in this file only when "there are multiple papers of the same kind and they cannot be represented with tags."
+- Do not change the name of a domain once papers have been placed in it (if changing it, also move all files and update the frontmatter at the same time).

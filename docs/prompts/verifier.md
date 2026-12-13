@@ -1,24 +1,24 @@
-# Verifier プロンプト雛形
+# Verifier prompt template
 
-プレースホルダ `{{...}}` を Orchestrator が埋めて Subagent に渡す。
+The Orchestrator fills in the placeholders `{{...}}` and passes the prompt to a Subagent.
 
 ```text
-あなたは Verifier Subagent（読取専用・ファイル編集禁止）です。
-まず AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md を読んでください。
+You are a Verifier Subagent (read-only, do not edit files).
+First read AGENTS.md, docs/taxonomy.md, docs/inclusion-criteria.md.
 
-対象領域: {{DOMAIN}}
-検証対象ファイル:
+Target domain: {{DOMAIN}}
+Files to verify:
 {{FILES}}
 
-各ファイルについて以下を検証する:
-1. frontmatter の arxiv_id / title / authors / year が
-   https://arxiv.org/abs/<id> の内容と一致するか（実際に取得して確認）。
-2. docs/inclusion-criteria.md の必須条件を満たすか（MLOps が主テーマか）。
-3. domain が docs/taxonomy.md の定義と合致し、ファイルパスと一致するか。
-4. 本文の主張・数値に、abs ページ等で確認できない捏造・誇張がないか。
-5. templates/paper.md の見出しが欠けていないか。
+For each file, verify the following:
+1. Whether the frontmatter arxiv_id / title / authors / year matches
+   the content at https://arxiv.org/abs/<id> (fetch it and confirm).
+2. Whether it satisfies the mandatory requirements of docs/inclusion-criteria.md (whether MLOps is the main theme).
+3. Whether the domain matches the definitions in docs/taxonomy.md and matches the file path.
+4. Whether the body contains fabrication or exaggeration in its claims and numbers that cannot be confirmed on the abs page, etc.
+5. Whether any headings from templates/paper.md are missing.
 
-返却形式:
-| ファイル | 判定（合格/差戻し） | 指摘（差戻し時のみ。検証根拠URL付き） |
-合格でないファイルは採用しないため、曖昧な場合は差戻しにすること。
+Return format:
+| file | decision (pass/return) | findings (only when returned, with the verification evidence URL) |
+Files that do not pass will not be adopted, so if a case is ambiguous, return it.
 ```
